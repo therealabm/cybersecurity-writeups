@@ -1,0 +1,18 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Linux shell scripts must always use LF line endings
+*.sh text eol=lf
+
+# Windows batch and PowerShell scripts must use CRLF line endings
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Treat binary files as raw data (prevent line ending conversion)
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.png binary
+*.jpg binary
+*.ico binary

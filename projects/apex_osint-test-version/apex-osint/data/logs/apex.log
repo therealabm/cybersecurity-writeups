@@ -1,0 +1,147 @@
+2026-08-09 21:22:13,296 [INFO] apex: BOT_OK @osintapex_bot id=8951058312 name=apex osint
+2026-08-09 21:22:13,296 [INFO] apex: BOT_OK @osintapex_bot id=8951058312 name=apex osint
+2026-08-09 21:22:13,297 [INFO] apex: polling boshlandi...
+BOT_OK @osintapex_bot id=8951058312
+2026-08-09 21:22:13,297 [INFO] apex: polling boshlandi...
+2026-08-09 21:23:05,983 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-08-09 21:23:05,983 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-08-09 21:23:10,737 [INFO] apex: BOT_OK @osintapex_bot id=8951058312 name=apex osint
+2026-08-09 21:23:10,738 [INFO] apex: polling boshlandi...
+2026-08-09 21:24:21,702 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2026-08-09 21:24:21,702 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8951058312)
+2026-08-09 21:25:55,331 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-08-09 21:27:01,202 [INFO] apex: BOT_OK @osintapex_bot id=8951058312 name=apex osint
+2026-08-09 21:27:01,203 [INFO] apex: polling boshlandi...
+2026-08-09 21:30:37,617 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-08-09 21:37:35,779 [INFO] apex: BOT_OK @osintapex_bot id=8951058312 name=apex osint
+2026-08-09 21:37:35,780 [INFO] apex: polling boshlandi...
+2026-08-09 21:37:36,275 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-08-09 21:37:49,744 [INFO] apex: BOT_OK @osintapex_bot id=8951058312 name=apex osint
+2026-08-09 21:37:49,745 [INFO] apex: polling boshlandi...
+2026-08-09 21:38:05,967 [WARNING] aiogram.dispatcher: Received SIGTERM signal
+2026-08-09 21:38:09,769 [INFO] apex: BOT_OK @osintapex_bot id=8951058312 name=apex osint
+2026-08-09 21:38:09,770 [INFO] apex: polling boshlandi...
+2026-08-09 21:38:40,346 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2026-08-09 21:38:40,346 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8951058312)
+2026-08-09 21:39:44,993 [ERROR] apex: handler error in menu_cb
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return await h(m, *a, **k)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/abdullajanov/apex-osint/modules/system.py", line 115, in menu_cb
+    lines.append("", "<i>Bo'limlar:</i>")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 21:39:47,931 [ERROR] apex: handler error in menu_cb
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return await h(m, *a, **k)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/abdullajanov/apex-osint/modules/system.py", line 115, in menu_cb
+    lines.append("", "<i>Bo'limlar:</i>")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 21:40:22,092 [ERROR] apex: handler error in menu_cb
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return await h(m, *a, **k)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/abdullajanov/apex-osint/modules/system.py", line 115, in menu_cb
+    lines.append("", "<i>Bo'limlar:</i>")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 21:40:23,437 [ERROR] apex: handler error in menu_cb
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return await h(m, *a, **k)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/abdullajanov/apex-osint/modules/system.py", line 115, in menu_cb
+    lines.append("", "<i>Bo'limlar:</i>")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 21:40:23,622 [ERROR] apex: handler error in menu_cb
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return await h(m, *a, **k)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/abdullajanov/apex-osint/modules/system.py", line 115, in menu_cb
+    lines.append("", "<i>Bo'limlar:</i>")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 21:41:12,646 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=%22%2B998883323230%22 "HTTP/1.1 200 OK"
+2026-08-09 21:41:12,799 [ERROR] apex: handler error in chain_cmd
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return await h(m, *a, **k)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/abdullajanov/apex-osint/modules/chain.py", line 228, in chain_cmd
+    md = chain_report(typ, q, sections)
+  File "/home/abdullajanov/apex-osint/modules/chain.py", line 52, in chain_report
+    out.append(f"**Turi:** `{typ}`  |  **Vaqt:** {ts}  |  **Bot:** APEX OSINT (Abdullajanov)", "")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 22:30:14,303 [INFO] httpx: HTTP Request: GET http://ip-api.com/json/192.168.1.1?fields=status,country,countryCode,regionName,city,zip,lat,lon,timezone,isp,org,as,query "HTTP/1.1 200 OK"
+2026-08-09 22:30:15,197 [INFO] httpx: HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=&longitude=&current_weather=true "HTTP/1.1 200 OK"
+2026-08-09 22:31:03,874 [INFO] httpx: HTTP Request: GET http://ip-api.com/json/144.124.192.38?fields=status,country,countryCode,regionName,city,zip,lat,lon,timezone,isp,org,as,query "HTTP/1.1 200 OK"
+2026-08-09 22:31:05,036 [INFO] httpx: HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=41.2615&longitude=69.2177&current_weather=true "HTTP/1.1 200 OK"
+2026-08-09 22:31:59,839 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=abdullajanov "HTTP/1.1 200 OK"
+2026-08-09 22:32:22,356 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=abdullajanov+muhammadjon+rustamjon+og%27li "HTTP/1.1 200 OK"
+2026-08-09 22:33:12,660 [ERROR] apex: handler error in chain_cmd
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return lang
+    
+  File "/home/abdullajanov/apex-osint/modules/chain.py", line 228, in chain_cmd
+    md = chain_report(typ, q, sections)
+  File "/home/abdullajanov/apex-osint/modules/chain.py", line 52, in chain_report
+    out.append(f"**Turi:** `{typ}`  |  **Vaqt:** {ts}  |  **Bot:** APEX OSINT (Abdullajanov)", "")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 22:33:28,450 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=%22%2B998883323230%22 "HTTP/1.1 200 OK"
+2026-08-09 22:33:28,585 [ERROR] apex: handler error in chain_cmd
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return lang
+    
+  File "/home/abdullajanov/apex-osint/modules/chain.py", line 228, in chain_cmd
+    md = chain_report(typ, q, sections)
+  File "/home/abdullajanov/apex-osint/modules/chain.py", line 52, in chain_report
+    out.append(f"**Turi:** `{typ}`  |  **Vaqt:** {ts}  |  **Bot:** APEX OSINT (Abdullajanov)", "")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 22:33:46,408 [ERROR] apex: handler error in menu_cb
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return lang
+    
+  File "/home/abdullajanov/apex-osint/modules/system.py", line 115, in menu_cb
+    await cb.answer()
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 22:34:10,489 [INFO] httpx: HTTP Request: GET https://t.me/abdullajaanov "HTTP/1.1 200 OK"
+2026-08-09 22:35:26,907 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=%22ghostman3301x%22+site%3At.me "HTTP/1.1 200 OK"
+2026-08-09 22:35:27,809 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=%40ghostman3301x+site%3At.me "HTTP/1.1 200 OK"
+2026-08-09 22:35:28,176 [INFO] httpx: HTTP Request: GET https://t.me/s/avseeurl?q=ghostman3301x "HTTP/1.1 302 Found"
+2026-08-09 22:35:28,352 [INFO] httpx: HTTP Request: GET https://t.me/avseeurl "HTTP/1.1 200 OK"
+2026-08-09 22:35:28,898 [INFO] httpx: HTTP Request: GET https://t.me/s/mili_rangel?q=ghostman3301x "HTTP/1.1 200 OK"
+2026-08-09 22:35:30,217 [INFO] httpx: HTTP Request: GET https://t.me/s/mmsubmovielinks?q=ghostman3301x "HTTP/1.1 200 OK"
+2026-08-09 22:35:30,837 [INFO] httpx: HTTP Request: GET https://t.me/s/StandChillowFilePC?q=ghostman3301x "HTTP/1.1 302 Found"
+2026-08-09 22:35:30,972 [INFO] httpx: HTTP Request: GET https://t.me/StandChillowFilePC "HTTP/1.1 200 OK"
+2026-08-09 22:35:31,596 [INFO] httpx: HTTP Request: GET https://t.me/s/ghostman_here?q=ghostman3301x "HTTP/1.1 302 Found"
+2026-08-09 22:35:31,758 [INFO] httpx: HTTP Request: GET https://t.me/ghostman_here "HTTP/1.1 200 OK"
+2026-08-09 22:35:32,520 [INFO] httpx: HTTP Request: GET https://t.me/s/medeberiyaacom?q=ghostman3301x "HTTP/1.1 200 OK"
+2026-08-09 22:35:33,381 [INFO] httpx: HTTP Request: GET https://t.me/s/gatewaypunditofficial?q=ghostman3301x "HTTP/1.1 200 OK"
+2026-08-09 22:37:49,613 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=%2B998883323230 "HTTP/1.1 202 Accepted"
+2026-08-09 22:38:09,468 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=%22%2B998883323230%22 "HTTP/1.1 202 Accepted"
+2026-08-09 22:38:09,609 [ERROR] apex: handler error in chain_cmd
+Traceback (most recent call last):
+  File "/home/abdullajanov/apex-osint/core/base.py", line 47, in wrapper
+    return lang
+    
+  File "/home/abdullajanov/apex-osint/modules/chain.py", line 228, in chain_cmd
+    md = chain_report(typ, q, sections)
+  File "/home/abdullajanov/apex-osint/modules/chain.py", line 52, in chain_report
+    out.append(f"**Turi:** `{typ}`  |  **Vaqt:** {ts}  |  **Bot:** APEX OSINT (Abdullajanov)", "")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+2026-08-09 22:38:47,856 [INFO] httpx: HTTP Request: GET https://www.gravatar.com/avatar/fdc3112ef64c145bfaa09fb446e6d1a9?d=404&s=80 "HTTP/1.1 404 Not Found"
+2026-08-09 22:38:49,344 [INFO] httpx: HTTP Request: GET https://html.duckduckgo.com/html/?q=%22abdullajaanov%40gmail.com%22 "HTTP/1.1 202 Accepted"

@@ -1,0 +1,18 @@
+[Unit]
+Description=APEX OSINT Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=abdullajanov
+WorkingDirectory=/home/abdullajanov/apex-osint
+ExecStart=/usr/bin/python3 /home/abdullajanov/apex-osint/main.py
+Restart=always
+RestartSec=10
+Environment=APEX_TOKEN=8951058312:AAEEp_KQFPRTpWeHlClHhvPtiRPffhfJh_s
+StandardOutput=append:/home/abdullajanov/apex-osint/data/logs/apex.log
+StandardError=append:/home/abdullajanov/apex-osint/data/logs/apex.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,9 +1,31 @@
-# Cybersecurity Write-ups & Pentest Reports
+#  Offensive Security & Penetration Testing Portfolio
 
-A structured repository of penetration testing write-ups, CTF walkthroughs, and security research notes across HackTheBox and TryHackMe.
 
-## Solved Machines Index
+Welcome to my personal cybersecurity research, penetration testing write-ups, and offensive methodology repository. Here I document practical labs, CTF machines, and vulnerability assessments completed across Hack The Box and TryHackMe.
 
-| Platform | Machine / Module | OS | Difficulty | Key Vulnerabilities | Write-up |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| HTB Academy | Nibbles (Getting Started) | Linux | Easy | Default Creds, File Upload RCE, Sudo Misconfig | [View](./hackthebox/academy/getting-started/nibbles/README.md) |
+
+ Researcher Profile
+
+Handle: \`@therealabm\` (Muhammad Abdullajanov)
+
+Focus Areas: Web Application Penetration Testing, Active Directory Exploitation, Linux/Windows Privilege Escalation
+
+Platforms: Hack The Box (Apprentice — Level 18+) | TryHackMe (Top 9% — Platinum League)
+
+
+\#\# Repository Structure
+
+
+cybersecurity-writeups/
+
+├── hackthebox/
+
+│   ├── academy/            \# Structured HTB Academy module labs (CPTS Path)
+
+│   └── machines/           \# Retired HTB boxes categorized by difficulty
+
+├── tryhackme/              \# TryHackMe learning paths & challenge rooms
+
+├── methodology-cheatsheets/\# Field-tested command references (PrivEsc, Web, AD)
+
+└── templates/              \# Standardized pentest report & write-up templates
